@@ -1,0 +1,105 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection_list_CR6gX8": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_UjhBWG": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "zum-schlafen-und-relaxen"
+          }
+        },
+        "featured_collection_AA6ria": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "napfe-und-matten-fur-hunde"
+          }
+        },
+        "featured_collection_hwYNgn": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "zubehor-fur-hunde"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_UjhBWG",
+        "featured_collection_AA6ria",
+        "featured_collection_hwYNgn"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_list_zzrhKx": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_JtMKxn": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "fur-spaziergange-und-ausfluge"
+          }
+        },
+        "featured_collection_TC8h9Q": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "zur-pflege"
+          }
+        },
+        "featured_collection_bYiVRX": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "accessoires-fur-hund"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_JtMKxn",
+        "featured_collection_TC8h9Q",
+        "featured_collection_bYiVRX"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "collection_list_CR6gX8",
+    "collection_list_zzrhKx",
+    "main"
+  ]
+}

@@ -1,0 +1,255 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "sku_NptyCa": {
+          "type": "sku",
+          "settings": {
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "icon_with_text_FCJrTH": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/planet-earth-isolated-realistic-d-rendered-extreme-quality-texture-my-best-render-white-52373842_19bdb9b7-64c2-4c04-925e-c198fa36646f.webp",
+            "heading_1": "Weltweite Lieferung",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/Germany_0bbc7e6c-a759-4de1-96ca-6a0a0cd0dcf5.jpg",
+            "heading_2": "Versand in Deutschland frei ab 75 €",
+            "icon_3": "truck",
+            "heading_3": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "sku_NptyCa",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "icon_with_text_FCJrTH",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "hover",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "collapsible_content_zk8C68": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_pC4fkf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Beschreibung",
+            "icon": "check_mark",
+            "row_content": "<p><strong>Komfortabel und ergonomisch.</strong> Die Ständer sind individuell an die Widerristhöhe angepasst, so dass sie die richtige Position des Hundes während der Fütterung gewährleisten.</p><p><strong>Stabil.</strong> Lunch Bar Stone Futterautomaten wackeln nicht. Der umlaufende Metallsockel sorgt für einen sicheren Halt der Konstruktion.</p><p><strong>Praktisch.</strong> Die Tischplatte schützt den Boden vor Verunreinigungen und Wasser, so dass keine Einstreu verwendet oder Schutzmatten gekauft werden müssen.</p><p><strong>Sicher für die Gesundheit. </strong>Alle Näpfe sind aus hochwertigem Edelstahl gefertigt, leicht zu entfernen und zu reinigen.</p><p>Sie sind wasserdicht und für den Einsatz im Freien und in Volieren geeignet.</p><p><strong>Leicht zu reinigen. </strong>Wischen Sie die Oberfläche einfach mit einem feuchten Schwamm ab.</p><p><strong>Stilvoll und schön.</strong> Lunch Bar Stone fügt sich perfekt in die Inneneinrichtung Ihres Hauses ein und passt zu Ihren Küchenarbeitsplatten und Fliesen auf dem Boden.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ydP8wt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Eigenschaften",
+            "icon": "check_mark",
+            "row_content": "<ul><li><strong>Product Type </strong>Hundenapf auf Ständer</li><li><strong>Für wen</strong>\tFür einen Hund</li><li><strong>Serie </strong>Lunch Bar Stone</li><li><strong>Größe </strong>Für Mini, Für Klein, Für Mittel</li><li><strong>Ausführung </strong>Auf einem Ständer, Auf Beinen</li><li><strong>Material der Schale </strong>Rostfreier Stahl</li><li><strong>Material der Tischplatte </strong>Kunststein</li><li><strong>Platzierung </strong>In einer Wohnung/einem Haus, im Freien/Terrasse/Gelände</li><li><strong>Züchten </strong>Beagle, Jack Russell, Chihuahua, Yorkshire Terrier, Spaniel, Mops, Dackel, Französische Bulldogge, Pekinese, Spitz, Toy Terrier, Fox Terrier, English Cocker Spaniel, Corgi, Malteser, Pomeranian Spitz, Pudel, Zwergpinscher, Shih Tzu, Bichon Frise, Pinscher, Russischer Toy Terrier, Toy Pudel, Zwergschnauzer, Bolonka, American Cocker Spaniel, Shiba Inu, Basenji, West Highland White Terrier, Minibull, Mitelschnauzer, Levretka, Xoloitzkuintli, Shelty, Kern Terrier, Scotch Terrier, Boston Terrier, Griffin, Petit Brabanson, Maltipoo</li><li><strong>Besondere Merkmale </strong>Für zwei Hunde, Für Cafés und Restaurants</li><li><strong>Anzahl der Näpfe 2</strong> Näpfe</li><li><strong>Volumen der Näpfe </strong>0,2 Liter, 0,45 Liter, 0,75 Liter</li><li><strong>Gewicht des Hundes </strong>bis 2 kg, von 2 kg bis 5 kg, von 5 kg bis 15 kg</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ECjxnT": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Größe",
+            "icon": "check_mark",
+            "row_content": "<p><strong>XS (28x14x5cm) </strong>ist die kleinste Größe - für Katzen und Katzen mit einer schmalen Schnauze, sowie kleine Hunde bis 2 kg (Chihuahuas, Mini-Spitz, Mini-Yorkies und Welpen kleiner Rassen). Volumen des Napfes: 0,2-0,24 Liter;<br/><strong><br/>S (36x18x7cm)</strong> klein - geeignet für kleine Hunde mit einem Gewicht von 2 bis 5 kg und alle Katzen (Yorkies, Chihuahuas, Maltipoo, Malteser, Toy Pudel, Spitzes, Britische Paddelhunde, usw.). Größe des Napfes: 0,35-0,45 Liter;<br/><strong><br/>M (42x21x10cm)</strong> mittel - für Haustiere von 5 - 12 kg (für Möpse, Dackel, Jack Russell, Shih Tzus, Französische Bulldoggen, Zwergschnauzer, West Highland White Terrier, Pekinesen, Maine Coons, Basenjis). Größe der Schale: 0,75-0,84 Liter;<br/><strong><br/>L (42x21x20cm) </strong>für große Hunde - für Hunde von 12-20 kg (Beagle, Spaniel, Foxterrier). Volumen des Napfes: 0,75-0,84 Liter.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_xHq3yz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Pflege",
+            "icon": "check_mark",
+            "row_content": "<p>Kann im Außenbereich verwendet werden.<br/>Den Ständer NICHT in der Spülmaschine waschen<br/>Die Schalen sind spülmaschinenfest</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_pC4fkf",
+        "collapsible_row_ydP8wt",
+        "collapsible_row_ECjxnT",
+        "collapsible_row_xHq3yz"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_rxctxp": {
+      "type": "multirow",
+      "blocks": {
+        "row_btVeHQ": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc06816-red-2-crop-copy-jpg-1-890x666.webp",
+            "caption": "",
+            "heading": "Komfortabel und Ergonomisch",
+            "text": "<p>Die Ständer sind individuell an die Widerristhöhe angepasst, so dass sie die richtige Position des Hundes während der Fütterung gewährleisten.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_rXWCGB": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc06686-1-red-crop-jpg-8-890x666.webp",
+            "caption": "",
+            "heading": "Stabil",
+            "text": "<p>Lunch Bar Stone Futterautomaten wackeln nicht. Der umlaufende Metallsockel sorgt für einen sicheren Halt der Konstruktion.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_3KPFbm": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc09826-jpg-8-890x666.webp",
+            "caption": "",
+            "heading": "Sicher für die Gesundheit",
+            "text": "<p>Alle Näpfe sind aus hochwertigem Edelstahl gefertigt, leicht zu entfernen und zu reinigen.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_btVeHQ",
+        "row_rXWCGB",
+        "row_3KPFbm"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Das könnte Ihnen auch gefallen",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
+    },
+    "17353123193e2332a5": {
+      "type": "apps",
+      "blocks": {
+        "trustshop_reviews_widget_box_gzWFkk": {
+          "type": "shopify://apps/trustshop-reviews/blocks/widget-box/18b0c4cc-5411-4b6e-922d-34fdc2f30ab9",
+          "settings": {
+            "selected_product": "",
+            "wrapper_class": ""
+          }
+        }
+      },
+      "block_order": [
+        "trustshop_reviews_widget_box_gzWFkk"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_zk8C68",
+    "multirow_rxctxp",
+    "related-products",
+    "17353123193e2332a5"
+  ]
+}

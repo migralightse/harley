@@ -1,0 +1,255 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "sku_NptyCa": {
+          "type": "sku",
+          "settings": {
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "icon_with_text_i4LLCh": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/planet-earth-isolated-realistic-d-rendered-extreme-quality-texture-my-best-render-white-52373842.webp",
+            "heading_1": "Weltweite Lieferung",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/Germany.jpg",
+            "heading_2": "Versand in Deutschland frei ab 75 €",
+            "icon_3": "truck",
+            "heading_3": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "sku_NptyCa",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "icon_with_text_i4LLCh",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "hover",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "collapsible_content_zk8C68": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_pC4fkf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Beschreibung",
+            "icon": "check_mark",
+            "row_content": "<p>Das Hundekissen wird mit einer Kopfstütze mit Befestigungsband geliefert, damit diejenigen, die gerne auf dem Kissen schlafen, ihren Kopf ablegen können. Bei Bedarf kann die Kopfstütze abgenommen werden.<br/><br/><strong>Das Kissen ist aus Möbelcord gefertigt </strong>- einem strapazierfähigen und verschleißfesten Stoff mit einer weichen, samtigen Textur.<br/><strong><br/>Tipp: </strong>Wenn Ihr Haustier viel haart oder ein nadelartiges Fell hat, ist das Memory Foam Pillow eine gute Wahl, da sich die Haare leicht entfernen lassen.<br/><br/>Der Bezug ist abnehmbar, mit verstärkten Fäden genäht und hat YKK-Verschlüsse.<br/><br/>Im Inneren ist das Kissen mit einer orthopädischen Latexkrümel-Füllung gefüllt, einer hygienischen und hypoallergenen Füllung, die keine Gerüche aufnimmt und keine Vermehrung von Staubmilben und anderen Mikroorganismen zulässt.<br/><br/><strong>Tipp:</strong> Um die Lebensdauer Ihres Produkts zu verlängern, empfehlen wir den Kauf eines zusätzlichen Ersatzbezugs. Während ein Bezug in der Wäsche ist, ist ein Ersatzbezug sehr praktisch.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ydP8wt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Eigenschaften",
+            "icon": "check_mark",
+            "row_content": "<ul><li><strong>Product Type </strong>Kissen</li><li><strong>Für wen</strong>\tFür einen Hund</li><li><strong>Serie </strong>Memory Foam</li><li><strong>Größe </strong>Für kleine, für mittlere, für große</li><li><strong>Konstruktion </strong>Zusammenklappbar, Mit abnehmbarem Bezug, mit einer Kopfstütze</li><li><strong>Form </strong>Rechteckig</li><li><strong>Material </strong>Möbelcord</li><li><strong>Ort der Platzierung </strong>In einer Wohnung / einem Haus</li><li><strong>Züchten\t\t</strong>Beagle, Jack Russell, Kurzhaar, Labrador Retriever, Spaniel, Mops, Dackel, Französische Bulldogge, Pekinese, Pit Bull, Staffordshire Terrier, Foxhound, Shar Pei, Englischer Cocker Spaniel, Corgi, Königspudel, Shih Tzu, Englische Bulldogge, Bull Terrier, Amstaff, Dobermann, Akita Inu, Samojeden, Zwergschnauzer, American Cocker Spaniel, Bulldogge, Shiba Inu, Basenji, West Highland White Terrier, Minibull, Mitelschnauzer, Whippet, Levretka, Xoloitzkuintli, Drathaar, Border Collie, Sheltie, Australian Shepherd (Aussie), Belgischer Schäferhund (Malinois), Kern Terrier, Scotch Terrier, Boxer, Boston Terrier, Griffin, Petit Brabanson</li><li><strong>Besonderheiten </strong>Orthopädisch, Memory Foam, Leicht zu reinigen das Fell, Für ältere Hunde, Reversibel, Für Shedding</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7ADWFy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Größe",
+            "icon": "check_mark",
+            "row_content": "<p><strong>M 80 x 60 x 10 cm</strong> - für Hunde bis zu 12 kg (für Möpse, Cairn Terrier, Basenjis, Maltipoo, Dackel, Französische Bulldoggen, Zwergschnauzer, West Highland White Terrier, Pekinesen).<br/><strong><br/>L 110 x 70 x 12 cm </strong>- für mittelgroße Hunde mit einem Gewicht bis zu 25 kg (für Shiba Inu, Corgi, Beagle, American Bull Terrier, Englische Bulldogge, Russischer Cockerspaniel)<br/><br/><strong>XL 120 x 80 x 12 cm</strong> - für große Hunde ab 25 kg (für Boxer, Cane Corsos, Labradore, Dobermänner, Staffordshire Terrier, Drathaars, Schäferhunde, Akita Inu, Vizslas, Weimaraner, Australian Shepherds, Border Collie)</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_xHq3yz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Pflege",
+            "icon": "check_mark",
+            "row_content": "<p><strong>ALLGEMEINE PFLEGEHINWEISE:</strong><br/>Nur der Bezug darf gewaschen werden.<br/>Die Kissen mit der Füllung dürfen NICHT gewaschen werden. Nur chemische Reinigung.<br/>Die Reinigung kann mit einem Staubsauger, einer Bürste und einem Kleberoller erfolgen.<br/><strong><br/>REINIGUNG DES BEZUGES:</strong><br/>Vor dem Waschen den Bezug abnehmen und die Reißverschlüsse schließen.<br/>In der Maschine im Schonwaschgang bei 30°-40° waschen.<br/>NICHT im Wäschetrockner oder in der Maschine trocknen.<br/>Sie können einen chlorfreien Fleckenentferner gemäß den Anweisungen verwenden (z.B. Vanish).</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_pC4fkf",
+        "collapsible_row_ydP8wt",
+        "collapsible_row_7ADWFy",
+        "collapsible_row_xHq3yz"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_rxctxp": {
+      "type": "multirow",
+      "blocks": {
+        "row_btVeHQ": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc5307-4-jpg-101-890x666.webp",
+            "caption": "",
+            "heading": "Memory-Foam-Füllung",
+            "text": "<p>Dank der Memory-Foam-Füllung passt sich das Kissen der Körperform an, sorgt für eine bequeme Position während der Ruhephase und beugt Gelenkproblemen vor.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_rXWCGB": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc02008-jpg-14-1000x1200-copy-jpg-21-890x666.webp",
+            "caption": "",
+            "heading": "Kopfstütze",
+            "text": "<p>Das Hundekissen wird mit einer Kopfstütze mit Befestigungsband geliefert, damit diejenigen, die gerne auf dem Kissen schlafen, ihren Kopf ablegen können. Bei Bedarf kann die Kopfstütze abgenommen werden.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_3KPFbm": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc-7759-1-jpg-12-890x666.webp",
+            "caption": "",
+            "heading": "Verlässlichkeit",
+            "text": "<p>Das Kissen ist aus Möbelcord gefertigt - einem strapazierfähigen und verschleißfesten Stoff mit einer weichen, samtigen Textur.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_btVeHQ",
+        "row_rXWCGB",
+        "row_3KPFbm"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Das könnte Ihnen auch gefallen",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
+    },
+    "17353123193e2332a5": {
+      "type": "apps",
+      "blocks": {
+        "trustshop_reviews_widget_box_gzWFkk": {
+          "type": "shopify://apps/trustshop-reviews/blocks/widget-box/18b0c4cc-5411-4b6e-922d-34fdc2f30ab9",
+          "settings": {
+            "selected_product": "",
+            "wrapper_class": ""
+          }
+        }
+      },
+      "block_order": [
+        "trustshop_reviews_widget_box_gzWFkk"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_zk8C68",
+    "multirow_rxctxp",
+    "related-products",
+    "17353123193e2332a5"
+  ]
+}

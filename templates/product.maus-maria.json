@@ -1,0 +1,287 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "sku_NptyCa": {
+          "type": "sku",
+          "settings": {
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "icon_with_text_cRC36G": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/planet-earth-isolated-realistic-d-rendered-extreme-quality-texture-my-best-render-white-52373842_19bdb9b7-64c2-4c04-925e-c198fa36646f.webp",
+            "heading_1": "Weltweite Lieferung",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/Germany_0bbc7e6c-a759-4de1-96ca-6a0a0cd0dcf5.jpg",
+            "heading_2": "Versand in Deutschland frei ab 75 €",
+            "icon_3": "truck",
+            "heading_3": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "sku_NptyCa",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "icon_with_text_cRC36G",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "hover",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "collapsible_content_zk8C68": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_pC4fkf": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "heading": "Beschreibung",
+            "icon": "check_mark",
+            "row_content": "<p><strong>Handgefertigte Qualität:</strong> Jedes Stachelrochen-Spielzeug wird sorgfältig von Hand gefertigt, was einen einzigartigen und langlebigen Spielgefährten gewährleistet.</p><p><strong>Perfekte Größe: </strong>Ideal für Katze, damit sie problemlos mit dem Spielzeug im Maul herumlaufen können.</p><p><strong>Einzigartige Persönlichkeit: </strong>Jeden Stachelrochen hat seine eigene Persönlichkeit, wobei die unterschiedlichen Halsfarben jedem Spielzeug einen Hauch von Einzigartigkeit verleihen.</p><p><strong>Ansprechendes Design: </strong>Das süße und verspielte Design unterhält und beschäftigt Ihr Haustier.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ydP8wt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Eigenschaften",
+            "icon": "check_mark",
+            "row_content": "<ul><li><strong>Product Type </strong>Spielzeug</li><li><strong>Für wen</strong>\tFür eine Katze</li><li><strong>Eine Art Spielzeug </strong>Seil, weich, Stachelrochen</li><li><strong>Material </strong>Tuch</li><li><strong>Farbe </strong>Grau</li><li><strong>Besonderheit </strong>Sicher, das sanfte Rascheln</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7ADWFy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Größe",
+            "icon": "check_mark",
+            "row_content": "<p>7–7,5 см.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_xHq3yz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Pflege",
+            "icon": "check_mark",
+            "row_content": "<p>Maschinelles Baden im schonenden Modus von 30° - 40°.</p><p>Sie mögen es NICHT, in Waschmaschinen oder Trocknern getrocknet zu werden.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_pC4fkf",
+        "collapsible_row_ydP8wt",
+        "collapsible_row_7ADWFy",
+        "collapsible_row_xHq3yz"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_VFMmBJ": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "Besser zusammen",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "spielzeug-besser-zusammen",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_rxctxp": {
+      "type": "multirow",
+      "blocks": {
+        "row_btVeHQ": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc4674-copy-jpg-7-890x666_22c30e50-2366-4e01-8713-194dfc20c47b.webp",
+            "caption": "",
+            "heading": "Anregend",
+            "text": "<p>Das sanfte Rascheln im Inneren unterhält Ihre Katze, regt zum aktiven Spielen an und weckt seine Neugier.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_rXWCGB": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/2019-08-14-16-56-02-jpg-1-890x666_cd8fe920-8203-48f0-9bf6-8c77fef6649b.webp",
+            "caption": "",
+            "heading": "Sicher",
+            "text": "<p>Jedes Material und jeder Füllstoff wird sorgfältig ausgewählt, um sowohl für Haustiere als auch für Menschen sicher zu sein, sodass Sie beim Spielen beruhigt sein können.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_3KPFbm": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/picture2_34edad1b-0fc2-4569-8d26-e3d2c5bd8f8c.png",
+            "caption": "",
+            "heading": "Mit Sorgfalt und Präzision handgefertigt",
+            "text": "<p>Jedes Spielzeug wird mit größter Sorgfalt und Liebe zum Detail handgefertigt. Dabei werden nur hochwertige, haustierfreundliche Materialien verwendet, die langlebig und sicher sind.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_btVeHQ",
+        "row_rXWCGB",
+        "row_3KPFbm"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "Das könnte Ihnen auch gefallen",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
+    },
+    "17353123193e2332a5": {
+      "type": "apps",
+      "blocks": {
+        "trustshop_reviews_widget_box_gzWFkk": {
+          "type": "shopify://apps/trustshop-reviews/blocks/widget-box/18b0c4cc-5411-4b6e-922d-34fdc2f30ab9",
+          "settings": {
+            "selected_product": "",
+            "wrapper_class": ""
+          }
+        }
+      },
+      "block_order": [
+        "trustshop_reviews_widget_box_gzWFkk"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_zk8C68",
+    "featured_collection_VFMmBJ",
+    "multirow_rxctxp",
+    "related-products",
+    "17353123193e2332a5"
+  ]
+}

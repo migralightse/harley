@@ -1,0 +1,255 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "sku_NptyCa": {
+          "type": "sku",
+          "settings": {
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "icon_with_text_JXhQtM": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/planet-earth-isolated-realistic-d-rendered-extreme-quality-texture-my-best-render-white-52373842.webp",
+            "heading_1": "Weltweite Lieferung",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/Germany.jpg",
+            "heading_2": "Versand in Deutschland frei ab 75 €",
+            "icon_3": "truck",
+            "heading_3": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "sku_NptyCa",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "icon_with_text_JXhQtM",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "hover",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "collapsible_content_zk8C68": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_pC4fkf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Beschreibung",
+            "icon": "check_mark",
+            "row_content": "<p>Dies ist eine großartige Schlaflösung für kurzhaarige Hunde, die frieren. Der Bezug ist auch für wärmeliebende Katzen geeignet.<br/><br/>Die Oberseite des Bettes besteht aus einer Möbelmatte mit weichem Kunstfell im Inneren. Der Bezug ist leicht abnehmbar und kann in der Maschine gewaschen werden.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ydP8wt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Eigenschaften",
+            "icon": "check_mark",
+            "row_content": "<ul><li><strong>Product Type </strong>Hundehöhle</li><li><strong>Für wen</strong>\tFür den Hund</li><li><strong>Serie </strong>Cover </li><li><strong>Blick auf das Haus</strong> Weich</li><li><strong>Konstruktion </strong>Zusammenklappbar, Mit abnehmbarem Deckel, Mit Verdeck, Mit Dach, Mit Decke</li><li><strong>Form </strong>Rund, Tasche</li><li><strong>Material </strong>VelouMöbelmatte mit weichem Kunstfell</li><li><strong>Ort der Platzierung </strong>In der Wohnung / im Haus</li><li><strong>Zühten </strong>Beagle, Jack Russell, Chihuahua, Yorkshire Terrier, Kurzhaar, Labrador Retriever, Spaniel, Mops, Dackel, Französische Bulldogge, Pekinese, Pit Bull, Spitz, Staffordshire Terrier, Toy Terrier, Fox Terrier, Shar Pei, English Cocker Spaniel, Corgi, Malteser, Pomeranian Spitz, Pudel, Königspudel, Zwergpinscher, Shih Tzu, Englische Bulldogge, Bichon Frise, Bull Terrier, Amstaff, Dobermann, Pincher, Akita Inu, Russischer Toy Terrier, Samojede, Toy Pudel, Zwergschnauzer, Bolonka, American Cocker Spaniel, Bulldogge, Shiba Inu, Basenji, West Highland White Terrier, Minibull, Mitelschnauzer, Whippet, Levretka, Xoloitzkuintli, Drathaar, Border Collie, Shelty, Australian Shepherd (Aussie), Belgischer Schäferhund (Malinois), Kern Terrier, Scotch Terrier, Boxer, Boston Terrier, Griffin, Petit Brabanson, Maltipoo</li><li><strong>Besonderheiten </strong>Orthopädisch, Ultra-weiche Oberfläche, Memory Foam, Leicht zu reinigen das Fell, Für kaltes Wetter, Für Shedding</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7ADWFy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Größe",
+            "icon": "check_mark",
+            "row_content": "<p><strong>S Durchmesser 50 cm </strong>- für Katzen und Kater bis zu 6 kg (Sphynx, Bengalkatze, Perser, Burmesen, Devon Rex, Abessinier)</p><p><strong>M Durchmesser 65 cm</strong> - für große Katzen und Katzen, oder für zwei, 7-13 kg (Maine Coon, Asian, Ragdoll, Great Scottish Fold Katze, oder für zwei kleine oder mittelgroße Katzen)</p><p><strong>L Durchmesser 85 cm</strong> - für mittelgroße Hunde bis 20 kg (für Whippets, Basenjis, Xoloitzquintli, kräftige französische Bulldoggen, Beagles, Spaniels, Bullterrier).<br/><strong><br/>XL Durchmesser 100cm</strong> - für große Hunde ab 20 kg (für Pharaohunde, Vizslas, Dalmatiner, Labradore, Staffordshire Terrier)</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_xHq3yz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Pflege",
+            "icon": "check_mark",
+            "row_content": "<p><strong>ALLGEMEINE PFLEGEHINWEISE:</strong><br/>Nur der Bezug darf gewaschen werden.<br/>Die Kissen mit der Füllung dürfen NICHT gewaschen werden. Nur chemische Reinigung.<br/>Die Reinigung kann mit einem Staubsauger, einer Bürste und einem Kleberoller erfolgen.<br/><strong><br/>REINIGUNG DES BEZUGES:</strong><br/>Vor dem Waschen den Bezug abnehmen und die Reißverschlüsse schließen.<br/>In der Maschine im Schonwaschgang bei 30°-40° waschen.<br/>NICHT im Wäschetrockner oder in der Maschine trocknen.<br/>Sie können einen chlorfreien Fleckenentferner gemäß den Anweisungen verwenden (z.B. Vanish).</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_pC4fkf",
+        "collapsible_row_ydP8wt",
+        "collapsible_row_7ADWFy",
+        "collapsible_row_xHq3yz"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_rxctxp": {
+      "type": "multirow",
+      "blocks": {
+        "row_btVeHQ": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc03917-2-jpg-9-890x666.webp",
+            "caption": "",
+            "heading": "Memory-Foam-Füllung",
+            "text": "<p>Das weiche Kapuzenbett ersetzt eine Decke und schafft einen gemütlichen Unterschlupf, während die Füllung aus Memory Foam den Körper des Tieres während der gesamten Ruhezeit stützt und die Gelenke entlastet.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_rXWCGB": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc07491-jpg-5-890x666.webp",
+            "caption": "",
+            "heading": "Großartige Schlaflösung",
+            "text": "<p>Dies ist eine großartige Schlaflösung für kurzhaarige Hunde, die frieren. Der Bezug ist auch für wärmeliebende Katzen geeignet.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_3KPFbm": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc09199-1-jpg-6-890x666.webp",
+            "caption": "",
+            "heading": "Gute Gefühle",
+            "text": "<p>Beeilen Sie sich, um Ihren Haustieren kuschelig warme Träume in den Hundehöhlen von Harley und Cho zu schenken!</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_btVeHQ",
+        "row_rXWCGB",
+        "row_3KPFbm"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Das könnte Ihnen auch gefallen",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
+    },
+    "17353123193e2332a5": {
+      "type": "apps",
+      "blocks": {
+        "trustshop_reviews_widget_box_gzWFkk": {
+          "type": "shopify://apps/trustshop-reviews/blocks/widget-box/18b0c4cc-5411-4b6e-922d-34fdc2f30ab9",
+          "settings": {
+            "selected_product": "",
+            "wrapper_class": ""
+          }
+        }
+      },
+      "block_order": [
+        "trustshop_reviews_widget_box_gzWFkk"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_zk8C68",
+    "multirow_rxctxp",
+    "related-products",
+    "17353123193e2332a5"
+  ]
+}

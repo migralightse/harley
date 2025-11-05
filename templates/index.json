@@ -1,0 +1,451 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_4ByxWY": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_bCfrkD": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wir gestalten, damit Sie wählen",
+            "heading_size": "h1"
+          }
+        },
+        "text_PHyzQD": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "buttons_i9hGQR": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "HUND",
+            "button_link_1": "shopify://pages/alles-fur-hunde",
+            "button_style_secondary_1": false,
+            "button_label_2": "KATZE",
+            "button_link_2": "shopify://pages/alles-fur-katzen",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_bCfrkD",
+        "text_PHyzQD",
+        "buttons_i9hGQR"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/photo_2025-04-29_12-06-51.jpg",
+        "image_overlay_opacity": 40,
+        "image_height": "medium",
+        "desktop_content_position": "bottom-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-52c2accd-7114-4ecc-a08d-2581fee1fb99",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "slideshow_wQzrLT": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_xMkWdj": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/viber_2025-02-21_17-07-58-632.jpg",
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "ALLES FÜR HUNDE",
+            "link": "shopify://pages/alles-fur-hunde",
+            "button_style_secondary": false,
+            "box_align": "top-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_33hw3m": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/viber_2025-02-27_11-48-36-876.jpg",
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "ALLES FÜR KATZEN",
+            "link": "shopify://pages/alles-fur-katzen",
+            "button_style_secondary": false,
+            "box_align": "top-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_kf3ebx": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/981.jpg",
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "KERAMISCHE SERIEN",
+            "link": "shopify://collections/hundenaepfe",
+            "button_style_secondary": false,
+            "box_align": "top-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_F8efyg": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/viber_2025-02-21_17-07-59-108.jpg",
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "BEQUEME BETTEN",
+            "link": "shopify://collections/zum-schlafen-und-relaxen",
+            "button_style_secondary": false,
+            "box_align": "top-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_y4T7n7": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/viber_2025-02-27_11-48-37-241.jpg",
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "HUNDENÄPFE AUF STÄNDER",
+            "link": "shopify://collections/hundenaepfe",
+            "button_style_secondary": false,
+            "box_align": "top-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "slide_xMkWdj",
+        "slide_33hw3m",
+        "slide_kf3ebx",
+        "slide_F8efyg",
+        "slide_y4T7n7"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
+        "slider_visual": "dots",
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "image_behavior": "ambient",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow zu deiner Marke"
+      }
+    },
+    "featured-collection": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "NEUE PRODUKTE",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "neue-produkte",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 56,
+        "padding_bottom": 68
+      }
+    },
+    "collection_list_xGinVF": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_RMtVkm": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "zum-schlafen-und-relaxen"
+          }
+        },
+        "featured_collection_BMnzG3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "zubehor-fur-hunde"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_RMtVkm",
+        "featured_collection_BMnzG3"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_nwnYqV": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "NÄPFE",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "hundenaepfe",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_blog_UXd8VP": {
+      "type": "featured-blog",
+      "settings": {
+        "heading": "WIR TEILEN UNSER WISSEN",
+        "heading_size": "h2",
+        "blog": "blog",
+        "post_limit": 3,
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_image": true,
+        "show_date": true,
+        "show_author": false,
+        "show_view_all": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_list_xFV7fc": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_YxEpYT": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "zum-schlafen-und-relaxen-fur-katzen"
+          }
+        },
+        "featured_collection_q9KDKG": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "napfe-und-matten-fur-katzen"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_YxEpYT",
+        "featured_collection_q9KDKG"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_Y6XnUK": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "SPIELZEUGE",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "spielzeug-fur-hunde",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_nRr9DA": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Hgm4Cg": {
+          "type": "heading",
+          "settings": {
+            "heading": "PREMIUM-HUNDETREPPE",
+            "heading_size": "h2"
+          }
+        },
+        "text_eXyTLP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Diese handgefertigte Treppe, die sowohl stilvoll als auch funktional ist, macht es Ihrem pelzigen Freund leicht, sich zu Ihnen ins Bett zu begeben, ohne dass Sie sich anstrengen müssen.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_8mEKPN": {
+          "type": "button",
+          "settings": {
+            "button_label": "HUNDETREPPE KAUFEN",
+            "button_link": "shopify://collections/treppe",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_Hgm4Cg",
+        "text_eXyTLP",
+        "button_8mEKPN"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/dsc00019-jpg-9-1000x1200.webp",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-75083c6c-a4b3-494c-aae3-b364bae13a56",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_H3UYUV": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_Apb9Fb": {
+          "type": "heading",
+          "settings": {
+            "heading": "@HARLEYANDCHO.DE",
+            "heading_size": "h2"
+          }
+        },
+        "text_DGhtaW": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "buttons_CXtafm": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "FOLGE UNS AUF INSTAGRAM",
+            "button_link_1": "https://www.instagram.com/harleyandcho.de",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Apb9Fb",
+        "text_DGhtaW",
+        "buttons_CXtafm"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Instagram_17f9fe74-2797-4cd9-9de9-b5ad583fdb22.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "desktop_content_position": "top-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "right",
+        "color_scheme": "scheme-a5091a4b-7cd0-4568-a604-dc8c15edf9bc",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    }
+  },
+  "order": [
+    "image_banner_4ByxWY",
+    "slideshow_wQzrLT",
+    "featured-collection",
+    "collection_list_xGinVF",
+    "featured_collection_nwnYqV",
+    "featured_blog_UXd8VP",
+    "collection_list_xFV7fc",
+    "featured_collection_Y6XnUK",
+    "image_with_text_nRr9DA",
+    "image_banner_H3UYUV"
+  ]
+}

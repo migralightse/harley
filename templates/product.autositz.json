@@ -1,0 +1,255 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "sku_NptyCa": {
+          "type": "sku",
+          "settings": {
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "icon_with_text_UcV9mB": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/planet-earth-isolated-realistic-d-rendered-extreme-quality-texture-my-best-render-white-52373842.webp",
+            "heading_1": "Weltweite Lieferung",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/Germany.jpg",
+            "heading_2": "Versand in Deutschland frei ab 75 €",
+            "icon_3": "none",
+            "heading_3": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "sku_NptyCa",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "icon_with_text_UcV9mB",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "hover",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "collapsible_content_zk8C68": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_pC4fkf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Beschreibung",
+            "icon": "check_mark",
+            "row_content": "<p><strong>Discovery-Autositz</strong></p><p><strong>Die Oberseite des Autositzes</strong> besteht aus strapazierfähigem Möbelstoff mit Soft-Touch-Effekt (sehr angenehm und weich in der Textur) in Kombination mit feuchtigkeitsabweisendem Oxford-Gewebe. Die Stoffe sind pflegeleicht und zuverlässig im Gebrauch.<br/><strong><br/>Im Inneren des Sitzes</strong> befindet sich eine Polyurethanschaumfüllung in einem stabilen Rahmen, der in einem separaten Bezug verpackt ist. Dadurch reist der Hund bequem, während der Stuhl zuverlässig fixiert ist und seine Form gut behält.<br/><br/>Alle YKK-Beschläge sind von hoher Qualität und langlebig.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ydP8wt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Eigenschaften",
+            "icon": "check_mark",
+            "row_content": "<ul><li><strong>Product Type </strong>Autositz</li><li><strong>Für wen</strong>\tFür einen Hund</li><li><strong>Serie </strong>Discovery</li><li><strong>Größe </strong>Für Mini, Für Klein</li><li><strong>Konstruktion </strong>Zusammenklappbar, Mit abnehmbarem Deckel, Mit Seiten</li><li><strong>Material </strong>Kord, Oxford</li><li><strong>Zweck </strong>Im Autoinnenraum </li><li><strong>Züchten </strong>Jack Russell, Chihuahua, Yorkshire Terrier, Mops, Dackel, Französische Bulldogge, Pekinese, Spitz, Toy Terrier, Fox Terrier, Malteser, Pomeranian Spitz, Pudel, Zwergpinscher, Shih Tzu, Bichon Frise, Pinscher, Russischer Toy Terrier, Toy Pudel, Zwergschnauzer, Bolonka, West Highland White Terrier, Sheltie, Kern Terrier, Scottish Terrier, Boston Terrier, Griffin, Petit Brabanson, Maltipoo</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7ADWFy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Größe",
+            "icon": "check_mark",
+            "row_content": "<p>Der Stuhl ist für alle Hunde mit einem Gewicht von 500 Gramm<strong> bis 10-12 kg </strong>geeignet (Chihuahuas, Yorkies, Vestas, Möpse, Jack Russells, Spitzes, Malteser, usw.)<br/><br/><strong>Außenmaße</strong>:<br/><br/>    Länge × Breite - 48 × 48 cm;<br/>    Höhe - 35 cm.<br/><br/><strong>Innenmaße</strong>:<br/><br/>    Länge × Breite - 35 × 35 cm;<br/>    Dicke des Kissens - 6 cm.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_xHq3yz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Pflege",
+            "icon": "check_mark",
+            "row_content": "<p><strong>Nur der Deckel kann gewaschen werden.</strong><br/>Die Füllung darf NICHT gewaschen werden.<br/>Sie kann mit einem Staubsauger, einer Bürste und einer Kleberolle trocken gereinigt werden.<br/><br/><strong>REINIGUNG DES BEZUGES:</strong><br/>Vor dem Waschen den Bezug abnehmen und die Reißverschlüsse schließen.<br/>In der Maschine im Schonwaschgang bei 30°-40° waschen.<br/>NICHT im Wäschetrockner oder in der Maschine trocknen.<br/>Sie können einen chlorfreien Fleckenentferner gemäß den Anweisungen verwenden (z.B. Vanish).</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_pC4fkf",
+        "collapsible_row_ydP8wt",
+        "collapsible_row_7ADWFy",
+        "collapsible_row_xHq3yz"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_rxctxp": {
+      "type": "multirow",
+      "blocks": {
+        "row_btVeHQ": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc05379-copy-jpg-13-890x666.webp",
+            "caption": "",
+            "heading": "Zuverlässigkeit",
+            "text": "<p>Der Sitz wird mit einem Sicherheitsgurt sicher im Auto befestigt, und der Hund wird mit einer Leine im Sitz fixiert. Die Ergonomie des Sitzes ermöglicht es Ihrem Hund, sitzend und liegend zu reisen (in jeder bequemen Position).</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_rXWCGB": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/1-jpg-1-890x666.webp",
+            "caption": "",
+            "heading": "Sicherheit",
+            "text": "<p>Wir haben die Leine und das Geschirr korallenfarben gestaltet, um Sie mit einer leuchtenden Farbe daran zu erinnern, dass Sie den Hund anschnallen müssen.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_3KPFbm": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/picture2_34edad1b-0fc2-4569-8d26-e3d2c5bd8f8c.png",
+            "caption": "",
+            "heading": "Mit Sorgfalt und Präzision handgefertigt",
+            "text": "<p>Jeder Autositz wird mit größter Sorgfalt und Liebe zum Detail handgefertigt. Dabei werden nur hochwertige, haustierfreundliche Materialien verwendet, die langlebig und sicher sind.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_btVeHQ",
+        "row_rXWCGB",
+        "row_3KPFbm"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Das könnte Ihnen auch gefallen",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
+    },
+    "17353123193e2332a5": {
+      "type": "apps",
+      "blocks": {
+        "trustshop_reviews_widget_box_gzWFkk": {
+          "type": "shopify://apps/trustshop-reviews/blocks/widget-box/18b0c4cc-5411-4b6e-922d-34fdc2f30ab9",
+          "settings": {
+            "selected_product": "",
+            "wrapper_class": ""
+          }
+        }
+      },
+      "block_order": [
+        "trustshop_reviews_widget_box_gzWFkk"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_zk8C68",
+    "multirow_rxctxp",
+    "related-products",
+    "17353123193e2332a5"
+  ]
+}

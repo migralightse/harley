@@ -1,0 +1,122 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-collection-banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": true,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "collection_list_48hT8y": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_TTTz7m": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "hundeholzbetten-1"
+          }
+        },
+        "featured_collection_TaQDQd": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "hundematten"
+          }
+        },
+        "featured_collection_NqcJPQ": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "hundekissen"
+          }
+        },
+        "featured_collection_jNdrJY": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "hundebetten"
+          }
+        },
+        "featured_collection_yqn3Hp": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "hundehohlen"
+          }
+        },
+        "featured_collection_HWjHJw": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "hundematratzen"
+          }
+        },
+        "featured_collection_MkFihH": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "hundesofa"
+          }
+        },
+        "featured_collection_iiYieY": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "hundehaeser"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_TTTz7m",
+        "featured_collection_TaQDQd",
+        "featured_collection_NqcJPQ",
+        "featured_collection_jNdrJY",
+        "featured_collection_yqn3Hp",
+        "featured_collection_HWjHJw",
+        "featured_collection_MkFihH",
+        "featured_collection_iiYieY"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main-collection-product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "vertical",
+        "enable_sorting": true,
+        "columns_mobile": "1",
+        "padding_top": 0,
+        "padding_bottom": 68
+      }
+    }
+  },
+  "order": [
+    "main-collection-banner",
+    "collection_list_48hT8y",
+    "main-collection-product-grid"
+  ]
+}

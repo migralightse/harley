@@ -1,0 +1,245 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "sku_NptyCa": {
+          "type": "sku",
+          "settings": {
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "icon_with_text_CqXqUj": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/planet-earth-isolated-realistic-d-rendered-extreme-quality-texture-my-best-render-white-52373842.webp",
+            "heading_1": "Weltweite Lieferung",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/Germany.jpg",
+            "heading_2": "Versand in Deutschland frei ab 75 €",
+            "icon_3": "truck",
+            "heading_3": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "sku_NptyCa",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "icon_with_text_CqXqUj",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "hover",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "collapsible_content_zk8C68": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_pC4fkf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Beschreibung",
+            "icon": "check_mark",
+            "row_content": "<p><strong>Tipp! </strong> Sie können herausfinden, ob das Produkt für Ihr Auto geeignet ist, indem Sie die Abmessungen Ihres Innenraums messen und sie mit den Abmessungen der Hängematte in der Größentabelle vergleichen.<br/><br/>Eine einsitzige Auto-Hängematte ist für absolut alle Haustiere geeignet. <br/><strong><br/>Tipp! </strong> Achten Sie auf die Abmessungen, da die Hängematte für einen Sitzplatz konzipiert ist, können sich mittelgroße und große Hunde nicht hinlegen, d. h. sie können im Sitzen fahren. Wenn Sie ein großes Haustier haben und lange Strecken zurücklegen, empfehlen wir Ihnen den Saver Auto-Hängemattentransformator. Er ist so konzipiert, dass er alle Rücksitze schützt. <br/><br/><strong>Tipp:  </strong>Um Ihre Reise noch sicherer zu machen, empfehlen wir Ihnen, eine Leine zu bestellen, um Ihr Haustier im Auto zu sichern. Und befestigen Sie diese ausschließlich am Helm.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ydP8wt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Eigenschaften",
+            "icon": "check_mark",
+            "row_content": "<ul><li><strong>Product Type </strong>Auto-Hängematten</li><li><strong>Für wen</strong>\tFür einen Hund</li><li><strong>Serie </strong>Saver</li><li><strong>Größe </strong>Für klein, Für mittel, Für groß</li><li><strong>Konstruktion </strong>Mit Seiten, Transformator</li><li><strong>Material </strong> Oxford</li><li><strong>Zweck </strong>Im Autoinnenraum </li><li><strong>Züchten </strong>Alabama, Beagle, Jack Russell, Chihuahua, Yorkshire Terrier, Kurzhaar, Labrador Retriever, Husky, Schäferhund, Spaniel, Mops, Dackel, Deutscher Schäferhund, Französische Bulldogge, Pekinese, Pit Bull, Spitz, Staffordshire Terrier, Tibetan Mastiff, Toy Terrier, Fox Terrier, Husky, Black Terrier, Sharpei, English Cocker Spaniel, Rottweiler, Corgi, Malteser, Pomeranian Spitz, Pudel, Königspudel, Zwergpinscher, Shih Tzu, Englische Bulldogge, Bichon Frise, Bull Terrier, Amstaff, American Akita, Malamute, Dobermann, Cane Corso, Kaukasischer Schäferhund, Pinscher, Akita Inu, Russian Toy Terrier, Samojede, Toy Pudel, Zwergschnauzer, Bolonka, American Cocker Spaniel, Berner Sennenhund, Bulldogge, Dalmatiner, Siba Inu, Basenji, West Highland White Terrier, Minibull, Mitelschnauzer, Ungarischer Vizsla, Weimaraner, Whippet, Levretka, Xoloitzkuintli, Drathaar, Border Collie, Sheltie, Australian Shepherd (Aussie), Belgischer Schäferhund (Malinois), Kern Terrier, Scotch Terrier, Boxer, Deutsche Dogge, Bordeaux Dogge, Boston Terrier, Griffin, Petit Brabanson, Maltipoo, Neufundländer, Bernhardiner, Tosa Inu, Zenenhund</li><li><strong>Merkmale </strong>Transformator, Wasserdicht</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_xHq3yz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Pflege",
+            "icon": "check_mark",
+            "row_content": "<p><strong>ALLGEMEINE PFLEGEHINWEISE:</strong><br/>Maschinenwaschbar.<br/>Kann chemisch gereinigt, gebürstet und mit einer Kleberolle geschrubbt werden.<br/>Maschinenwäsche* im Schonwaschgang bei 30°-40°.</p><p><strong>NICHT</strong> im Tumbler oder Wäschetrockner trocknen.<br/><strong>KEINE</strong> Fleckenentferner verwenden.<br/><br/>*Die Auto-Hängematte kann bei häufigem Waschen ihre Wasserfestigkeit verlieren. Sie können Produkte für wasserbeständige Stoffe verwenden</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_pC4fkf",
+        "collapsible_row_ydP8wt",
+        "collapsible_row_xHq3yz"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_rxctxp": {
+      "type": "multirow",
+      "blocks": {
+        "row_btVeHQ": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/photo-2021-05-21-15-23-36-jpeg-7-890x666.webp",
+            "caption": "",
+            "heading": "Bequemlichkeit",
+            "text": "<p>Die Auto-Hängematte sorgt dafür, dass die Passagiere und Ihr Hund es bequem haben und Ihr Auto sauber bleibt. Das Produkt schützt die Sitze vor Haaren, Schmutz, Feuchtigkeit und unruhigen Passagieren. </p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_rXWCGB": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc05158-copy-1-jpg-19-890x666.webp",
+            "caption": "",
+            "heading": "Schutz",
+            "text": "<p>Die Hängematte schützt den gesamten Sitz und die Tür. Sie ist aus hochfesten Materialien gefertigt und nimmt keine Gerüche auf. </p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_3KPFbm": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/picture2_34edad1b-0fc2-4569-8d26-e3d2c5bd8f8c.png",
+            "caption": "",
+            "heading": "Mit Sorgfalt und Präzision handgefertigt",
+            "text": "<p>Jede Auto-Hängematte wird mit größter Sorgfalt und Liebe zum Detail handgefertigt. Dabei werden nur hochwertige, haustierfreundliche Materialien verwendet, die langlebig und sicher sind.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_btVeHQ",
+        "row_rXWCGB",
+        "row_3KPFbm"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Das könnte Ihnen auch gefallen",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
+    },
+    "17353123193e2332a5": {
+      "type": "apps",
+      "blocks": {
+        "trustshop_reviews_widget_box_gzWFkk": {
+          "type": "shopify://apps/trustshop-reviews/blocks/widget-box/18b0c4cc-5411-4b6e-922d-34fdc2f30ab9",
+          "settings": {
+            "selected_product": "",
+            "wrapper_class": ""
+          }
+        }
+      },
+      "block_order": [
+        "trustshop_reviews_widget_box_gzWFkk"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_zk8C68",
+    "multirow_rxctxp",
+    "related-products",
+    "17353123193e2332a5"
+  ]
+}

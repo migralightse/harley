@@ -1,0 +1,105 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection_list_CR6gX8": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_UjhBWG": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "zum-schlafen-und-relaxen-fur-katzen"
+          }
+        },
+        "featured_collection_AA6ria": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "napfe-und-matten-fur-katzen"
+          }
+        },
+        "featured_collection_hwYNgn": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "zubehor-fur-katzen"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_UjhBWG",
+        "featured_collection_AA6ria",
+        "featured_collection_hwYNgn"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collection_list_zzrhKx": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_LzCgPP": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "katzenautositzen"
+          }
+        },
+        "featured_collection_ymbpbP": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "kratzbaume-fur-katzen"
+          }
+        },
+        "featured_collection_rFcwr3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "accessoires-fur-katze"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_LzCgPP",
+        "featured_collection_ymbpbP",
+        "featured_collection_rFcwr3"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "collection_list_CR6gX8",
+    "collection_list_zzrhKx",
+    "main"
+  ]
+}

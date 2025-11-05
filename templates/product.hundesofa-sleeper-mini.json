@@ -1,0 +1,255 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "sku_NptyCa": {
+          "type": "sku",
+          "settings": {
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "icon_with_text_jLiyUb": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "vertical",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/planet-earth-isolated-realistic-d-rendered-extreme-quality-texture-my-best-render-white-52373842.webp",
+            "heading_1": "Weltweite Lieferung",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/Germany.jpg",
+            "heading_2": "Versand in Deutschland frei ab 75 €",
+            "icon_3": "truck",
+            "heading_3": ""
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "sku_NptyCa",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "icon_with_text_jLiyUb",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "hover",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "collapsible_content_zk8C68": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_pC4fkf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Beschreibung",
+            "icon": "check_mark",
+            "row_content": "<p>Das Sofa Sleeper Mini ist ein hochwertiges Freizeitprodukt:</p><p>Bequeme Körperposition während des Schlafs, vor allem für diejenigen, die sich gerne voll ausstrecken;</p><p>Hypoallergenes Holofaser-Füllmaterial - ein sicheres, elastisches Füllmaterial, das seine Form gut hält.</p><p>Leichte und einfache Reinigung der Liege (der Bezug ist maschinenwaschbar, bei 30 Grad Feinwäsche).</p><p>Strapazierfähiger Bezug aus Möbelvelours - getestet von Hunderten von Pfoten: das Sofa ist resistent gegen Wühlen und Buddeln.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ydP8wt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Eigenschaften",
+            "icon": "check_mark",
+            "row_content": "<ul><li><strong>Product Type </strong>Sofa</li><li><strong>Für wen</strong>\tFür einen Hund</li><li><strong>Serie </strong>Sleeper Mini</li><li><strong>Größe </strong>Für Mini, für die Kleinen</li><li><strong>Konstruktion </strong>Zusammenklappbar, Mit abnehmbarem Deckel, Mit Seiten</li><li><strong>Form </strong>Rechteckig</li><li><strong>Material </strong>Velours</li><li><strong>Ort der Platzierung</strong> In einer Wohnung / einem Haus</li><li><strong>Züchten\t\t</strong>Jack Russell, Chihuahua, Yorkshire Terrier, Mops, Dackel, Französische Bulldogge, Pekinese, Spitz, Toy Terrier, Foxterrier, Malteser, Spitz, Pudel, Zwergpinscher, Shih Tzu, Bichon Frise, Pinscher, Russischer Toy Terrier, Zwergpudel, Miniatur Schnauzer, Bolonka, West Highland White Terrier, Sheltie, Cairn Terrier, Scotch Terrier, Boston Terrier, Griffin, Petit Brabanson, Maltipoo</li><li><strong>Besonderheiten </strong>Anti-Kralle, Leicht zu reinigen das Fell, Für ältere Haustiere, Für Shedding</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7ADWFy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Größe",
+            "icon": "check_mark",
+            "row_content": "<p><strong>Länge: </strong>70 cm.</p><p><strong>Breite: </strong>50 cm.</p><p><strong>Schlafplatz innen:</strong> 45*38.<br/><br/>Empfohlen für Hunde und Katzen bis zu 5 kg (Bett für Toy Terrier, Spitzes, Chihuahuas, Yorkies, Maltipoo, Papillons, Malteser, Katzen).</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_xHq3yz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Pflege",
+            "icon": "check_mark",
+            "row_content": "<p><strong>ALLGEMEINE PFLEGEHINWEISE:</strong><br/>Sie können den Bezug und die Kissen mit der Füllung waschen.<br/>Es kann mit einem Staubsauger trocken gereinigt, gebürstet und mit einer klebrigen Rolle geschrubbt werden.<br/><strong><br/>REINIGUNG DES BEZUGES:</strong><br/>Ziehen Sie vor dem Waschen den Bezug ab und schließen Sie die Reißverschlüsse.<br/>In der Maschine im Schonwaschgang bei 30°-40° waschen.<br/>NICHT im Wäschetrockner oder in der Maschine trocknen.<br/>Sie können einen chlorfreien Fleckenentferner gemäß den Anweisungen verwenden (z. B. Vanish).<br/><strong><br/>KOPFKISSEN MIT FÜLLUNG:</strong><br/>Schonende Handwäsche in kaltem Wasser ohne Schleudern.<br/>NICHT in der Waschmaschine oder im Trockner trocknen.<br/>Nach dem Trocknen aufschütteln.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_pC4fkf",
+        "collapsible_row_ydP8wt",
+        "collapsible_row_7ADWFy",
+        "collapsible_row_xHq3yz"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_rxctxp": {
+      "type": "multirow",
+      "blocks": {
+        "row_btVeHQ": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc00686-jpg-5-890x666.webp",
+            "caption": "",
+            "heading": "Bequem",
+            "text": "<p>Bequeme Körperposition während des Schlafs, vor allem für diejenigen, die sich gerne voll ausstrecken</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_rXWCGB": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc09711-red-jpg-2-890x666.webp",
+            "caption": "",
+            "heading": "Velours-Hundesofa",
+            "text": "<p>Strapazierfähiger Bezug aus Möbelvelours - getestet von Hunderten von Pfoten: das Sofa ist resistent gegen Wühlen und Buddeln.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_3KPFbm": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/dsc09781-red-jpg-1-890x666_3a0974a1-801f-4ebe-978e-fee655b48051.webp",
+            "caption": "",
+            "heading": "Hypoallergenes Füllmaterial",
+            "text": "<p>Hypoallergenes Holofaser-Füllmaterial - ein sicheres, elastisches Füllmaterial, das seine Form gut hält.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_btVeHQ",
+        "row_rXWCGB",
+        "row_3KPFbm"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Das könnte Ihnen auch gefallen",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
+    },
+    "17353123193e2332a5": {
+      "type": "apps",
+      "blocks": {
+        "trustshop_reviews_widget_box_gzWFkk": {
+          "type": "shopify://apps/trustshop-reviews/blocks/widget-box/18b0c4cc-5411-4b6e-922d-34fdc2f30ab9",
+          "settings": {
+            "selected_product": "",
+            "wrapper_class": ""
+          }
+        }
+      },
+      "block_order": [
+        "trustshop_reviews_widget_box_gzWFkk"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_zk8C68",
+    "multirow_rxctxp",
+    "related-products",
+    "17353123193e2332a5"
+  ]
+}
