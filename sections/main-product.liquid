@@ -72,11 +72,33 @@
     >
   {%- endif -%}
 
-  {% assign variant_images = product.images | where: 'attached_to_variant?', true | map: 'src' %}
-  <div class="page-width">
+    {% comment %} --- ЛОГІКА ФІЛЬТРАЦІЇ ГАЛЕРЕЇ ЗА ALT TEXT --- {% endcomment %}
+    {%- liquid
+        assign color_option_name = 'Farbe'
+        assign color_option_index = -1
+        for option in product.options_with_values
+            if option.name contains color_option_name or option.name contains 'Color' or option.name contains 'Colour'
+                assign color_option_index = forloop.index0
+                assign color_option_name = option.name
+                break
+            endif
+        endfor
+
+        assign product_alt_prefix = product.title | append: '#' | downcase | replace: ' ', ''
+
+        assign filtered_media = product.media
+
+        assign initial_color_value = product.selected_or_first_available_variant.options[color_option_index] | downcase | replace: ' ', ''
+    -%}
+    {% assign variant_images = product.images | where: 'attached_to_variant?', true | map: 'src' %}
+    <div class="page-width" data-product-alt-prefix="{{ product_alt_prefix }}">
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
       <div class="grid__item product__media-wrapper">
-        {% render 'product-media-gallery', variant_images: variant_images %}
+          {% render 'product-media-gallery',
+                  variant_images: variant_images,
+                  product: product,
+                  initial_color_value: initial_color_value
+          %}
       </div>
       <div class="product__info-wrapper 111 grid__item{% if settings.page_width > 1400 and section.settings.media_size == "small" %} product__info-wrapper--extra-padding{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
         <section
@@ -774,6 +796,14 @@
         {% render 'product-media-modal', variant_images: variant_images %}
 </product-info>
 
+
+
+<style>
+    .hidden-media-color,
+    .hidden-media-color-thumbnail {
+        display: none !important;
+    }
+</style>
 
 
 

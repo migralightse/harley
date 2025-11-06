@@ -177,6 +177,9 @@ if (!customElements.get('product-info')) {
 
           this.updateMedia(html, variant?.featured_media?.id);
 
+            const selectedColorValue = variant?.options[0] || variant?.options[1] || variant?.options[2];
+            this.filterMediaByColor(selectedColorValue);
+
           const updateSourceFromDestination = (id, shouldHide = (source) => false) => {
             const source = html.getElementById(`${id}-${this.sectionId}`);
             const destination = this.querySelector(`#${id}-${this.dataset.section}`);
@@ -310,6 +313,9 @@ if (!customElements.get('product-info')) {
         if (modalContent && newModalContent) modalContent.innerHTML = newModalContent.innerHTML;
       }
 
+
+
+
       setQuantityBoundries() {
         const data = {
           cartQuantity: this.quantityInput.dataset.cartQuantity ? parseInt(this.quantityInput.dataset.cartQuantity) : 0,
@@ -408,9 +414,58 @@ if (!customElements.get('product-info')) {
         return document.querySelector(`quick-order-list[data-id^="${quickOrderListSectionId}"]`);
       }
 
+
+
+        filterMediaByColor(selectedColorValue) {
+            if (!selectedColorValue) return;
+
+            const galleryWrapper = this.querySelector('.product__media-wrapper');
+            if (!galleryWrapper) return;
+
+            // 1. Очищуємо та форматуємо вибраний колір (наприклад, 'Denim' -> 'denim')
+            const cleanColor = selectedColorValue.toLowerCase().replace(/\s/g, '');
+
+            // 2. Фільтрація всіх медіа-елементів та мініатюр
+            const allMedia = galleryWrapper.querySelectorAll('[data-color-match]');
+
+            // 3. Зберігаємо ID активного медіа (featured media)
+            const currentActiveMediaId = this.querySelector(`media-gallery`)?.dataset.activeMedia;
+            let firstMatchingMediaId = null;
+
+            allMedia.forEach(mediaItem => {
+                const mediaColor = mediaItem.dataset.colorMatch;
+                const mediaId = mediaItem.dataset.mediaId;
+
+                if (mediaColor === cleanColor) {
+                    // Показати елемент
+                    mediaItem.classList.remove('hidden-media-color', 'hidden-media-color-thumbnail');
+                    if (!firstMatchingMediaId) {
+                        firstMatchingMediaId = mediaId;
+                    }
+                } else {
+                    // Сховати елемент
+                    mediaItem.classList.add('hidden-media-color', 'hidden-media-color-thumbnail');
+                }
+            });
+
+            // 4. Перехід на перший видимий слайд (для оновлення слайдера)
+            if (firstMatchingMediaId) {
+                // Перемикаємо слайдер на перший знайдений елемент цього кольору
+                this.querySelector(`media-gallery`)?.setActiveMedia?.(firstMatchingMediaId, true);
+            } else if (currentActiveMediaId) {
+                // Якщо новий колір не має медіа, повертаємося до featured media
+                this.querySelector(`media-gallery`)?.setActiveMedia?.(currentActiveMediaId, true);
+            }
+        }
+
+
+
+
       get sectionId() {
         return this.dataset.originalSection || this.dataset.section;
       }
+
+
     }
   );
 }
