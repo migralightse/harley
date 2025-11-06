@@ -179,73 +179,8 @@
                                 show_quick_add: section.settings.enable_quick_add,
                                 section_id: section.id
                         %}
-
-                        {%- liquid
-                            assign color_option_name = 'Farbe'
-                            assign swatch_option = null
-
-                            for option in product.options_with_values
-                                if option.name == color_option_name or option.name == 'Color' or option.name == 'Colour'
-                                    assign swatch_option = option
-                                    break
-                                endif
-                            endfor
-
-                            if swatch_option and swatch_option.values.size > 1
-                                assign color_variants_to_display = 4
-                                assign total_colors = swatch_option.values.size
-                                assign hidden_colors_count = 0
-
-                                if total_colors > color_variants_to_display
-                                    assign hidden_colors_count = total_colors | minus: color_variants_to_display
-                                endif
-
-                                assign colors_loop_limit = total_colors
-
-                                if hidden_colors_count > 0
-                                    assign colors_loop_limit = color_variants_to_display
-                                endif
-                            endif
-                        -%}
-
-
-                        {% if swatch_option and swatch_option.values.size > 1 %}
-                            <div class="product-swatch-list">
-                                {% for value in swatch_option.values limit: colors_loop_limit %}
-                                    {% liquid
-                                        assign option_index_to_match = 'option' | append: swatch_option.position
-                                        assign variant_for_color = product.variants | where: option_index_to_match, value.name | first
-
-                                        assign swatch_data = value.swatch
-                                        assign final_style = 'background-color: transparent;'
-
-                                        if swatch_data.color != blank
-                                            assign final_style = 'background-color: ' | append: swatch_data.color | append: ';'
-                                        elsif swatch_data.image != blank
-                                            assign final_style = 'background-image: url(' | append: swatch_data.image | image_url: width: 40 | append: '); background-size: cover;'
-                                        else
-                                            assign final_style = 'background-color: ' | append: value.name | downcase | remove: ' ' | append: ';'
-                                        endif
-                                    %}
-
-                                    <a
-                                            href="{{ variant_for_color.url | default: product.url }}"
-                                            style="{{ final_style }}"
-                                            class="product-swatch"
-                                            title="{{ value.name }}"
-                                    >
-                                        <span class="visually-hidden">{{ value.name }}</span>
-                                    </a>
-                                {% endfor %}
-
-                                {% if hidden_colors_count > 0 %}
-                                    <a href="{{ product.url }}" class="product-swatch product-swatch--more" title="{{ 'products.product.color_count' | t: count: hidden_colors_count }}">
-                                        +{{ hidden_colors_count }}
-                                    </a>
-                                {% endif %}
-                            </div>
-                        {% endif %}
                     </li>
+
 
                     {%- assign skip_card_product_styles = true -%}
                 {%- endfor -%}
@@ -268,42 +203,34 @@
 
 
 <style>
-    /* Робить li елемент контейнером для абсолютно позиціонованих swatches */
     .product-card-wrapper {
         position: relative;
     }
 
-    /* Контейнер для списку Swatches */
     .product-swatch-list {
+        position: relative;
+        z-index: 10;
         display: flex;
-        gap: 5px; /* Відстань між кругами */
+        gap: 5px;
         align-items: center;
-        justify-content: center; /* Центрування swatches */
-
-        /* Розміщення: Виїзд під картку */
-        position: absolute;
-        bottom: 50px; /* Відступ від низу картки, щоб не перекривати ціну/назву */
-        left: 50%;
-        transform: translateX(-50%);
-
-        padding: 5px 10px;
-        background: white; /* Фон для swatches */
-        border-radius: 20px;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-
-        /* Приховування за замовчуванням (з'являється при наведенні або на мобільному) */
+        justify-content: center;
+        padding: 12px 10px 24px 10px;
+        background: white;
+        margin-top: 0!important;
         opacity: 0;
         visibility: hidden;
-        transition: opacity 0.3s ease, visibility 0.3s ease;
+        transition: opacity 0.3s ease, visibility 0.3s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .product-swatch:hover {
+        border: 1px solid #C9D3D9;
+        box-shadow: 0 0 0 1px white, 0 0 0 3px #C9D3D9;
     }
 
-    /* Показати swatches при наведенні на картку */
     .product-card-wrapper:hover .product-swatch-list {
         opacity: 1;
         visibility: visible;
     }
 
-    /* Стилі для індивідуального Swatch */
     .product-swatch {
         display: block;
         width: 20px;
@@ -313,15 +240,14 @@
         box-sizing: border-box;
         cursor: pointer;
         text-decoration: none;
-        flex-shrink: 0; /* Не дозволяти зменшуватися */
+        flex-shrink: 0;
     }
 
-    /* Стилі для кнопки +N */
     .product-swatch--more {
         width: 22px;
         height: 22px;
         border: none;
-        background: #f0f0f0; /* Світло-сірий фон для +N */
+        background: #f0f0f0;
         font-size: 11px;
         font-weight: bold;
         color: var(--color-foreground);
@@ -331,6 +257,18 @@
         text-decoration: none;
         flex-shrink: 0;
     }
+
+
+    .grid--3-col-desktop .grid__item{
+        height: 314px!important;
+    }
+
+    @media (max-width: 990px) {
+        .grid--3-col-desktop .grid__item {
+            height: auto!important;
+        }
+    }
+
 </style>
 
 

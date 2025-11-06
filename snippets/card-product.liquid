@@ -204,7 +204,76 @@
               </p>
             {%- endif -%}
 
-            {% render 'price', product: card_product, price_class: '', show_compare_at_price: true %}
+              {% render 'price', product: card_product, price_class: '', show_compare_at_price: true %}
+
+              {%- liquid
+                  assign color_option_name = 'Farbe'
+                  assign swatch_option = null
+
+                  for option in card_product.options_with_values
+                      if option.name == color_option_name or option.name == 'Color' or option.name == 'Colour'
+                          assign swatch_option = option
+                          break
+                      endif
+                  endfor
+
+                  if swatch_option and swatch_option.values.size > 1
+                      assign color_variants_to_display = 4
+                      assign total_colors = swatch_option.values.size
+                      assign hidden_colors_count = 0
+
+                      if total_colors > color_variants_to_display
+                          assign hidden_colors_count = total_colors | minus: color_variants_to_display
+                      endif
+
+                      assign colors_loop_limit = total_colors
+
+                      if hidden_colors_count > 0
+                          assign colors_loop_limit = color_variants_to_display
+                      endif
+                  endif
+              -%}
+
+              {% if swatch_option and swatch_option.values.size > 1 %}
+                  <div class="product-swatch-list">
+                      {% for value in swatch_option.values limit: colors_loop_limit %}
+                          {% liquid
+                              assign option_index_to_match = 'option' | append: swatch_option.position
+                              assign variant_for_color = card_product.variants | where: option_index_to_match, value.name | first
+
+                              assign swatch_data = value.swatch
+                              assign final_style = 'background-color: transparent;'
+
+                              if swatch_data.color != blank
+                                  assign final_style = 'background-color: ' | append: swatch_data.color | append: ';'
+                              elsif swatch_data.image != blank
+                                  assign final_style = 'background-image: url(' | append: swatch_data.image | image_url: width: 40 | append: '); background-size: cover;'
+                              else
+                                  assign final_style = 'background-color: ' | append: value.name | downcase | remove: ' ' | append: ';'
+                              endif
+                          %}
+
+                          <a
+                                  {% if variant_for_color.id %}
+                                      href="{{ card_product.url }}?variant={{ variant_for_color.id }}"
+                                  {% else %}
+                                      href="{{ card_product.url }}"
+                                  {% endif %}
+                                  style="{{ final_style }}"
+                                  class="product-swatch"
+                                  title="{{ value.name }}"
+                          >
+                              <span class="visually-hidden">{{ value.name }}</span>
+                          </a>
+                      {% endfor %}
+
+                      {% if hidden_colors_count > 0 %}
+                          <a href="{{ card_product.url }}" class="product-swatch product-swatch--more" title="{{ 'products.product.color_count' | t: count: hidden_colors_count }}">
+                              +{{ hidden_colors_count }}
+                          </a>
+                      {% endif %}
+                  </div>
+              {% endif %}
             {%- if card_product.quantity_price_breaks_configured? -%}
               {% if card_product.variants.size == 1 and quick_add == 'bulk' %}
                 {% liquid
@@ -287,6 +356,7 @@
               {% endif %}
             {%- endif -%}
           </div>
+
         </div>
         {% assign product_form_id = 'quick-add-' | append: section_id | append: card_product.id %}
         {% if quick_add == 'standard' %}
