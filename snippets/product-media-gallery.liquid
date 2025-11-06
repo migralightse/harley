@@ -68,13 +68,17 @@
                 assign media_alt = featured_media.alt | downcase | replace: ' ', ''
                 assign media_color_value = media_alt | split: '#' | last
 
+                assign is_initial_match = false
+                if initial_color_value != blank and media_color_value == initial_color_value
+                    assign is_initial_match = true
+                endif
             -%}
 
             <li
                     id="Slide-{{ section.id }}-{{ featured_media.id }}"
-                    class="product__media-item grid__item slider__slide is-active{% if single_media_visible %} product__media-item--single{% endif %}{% if featured_media.media_type != 'image' %} product__media-item--full{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
-                    data-media-id="{{ section.id }}-{{ featured_media.id }}"
-                    data-color-match="{{ media_color_value }}"
+                    class="product__media-item grid__item slider__slide is-active{% if single_media_visible %} product__media-item--single{% endif %}{% if featured_media.media_type != 'image' %} product__media-item--full{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} {% unless is_initial_match %} hidden-media-color {% endunless %}"
+            data-media-id="{{ section.id }}-{{ featured_media.id }}"
+            data-color-match="{{ media_color_value }}"
             >
             {%- assign media_position = 1 -%}
             {% render 'product-thumbnail',
@@ -115,9 +119,9 @@
             {%- unless media.id == product.selected_or_first_available_variant.featured_media.id -%}
                 <li
                         id="Slide-{{ section.id }}-{{ media.id }}"
-                        class="product__media-item grid__item slider__slide{% if single_media_visible %} product__media-item--single{% endif %}{% if product.selected_or_first_available_variant.featured_media == nil and forloop.index == 1 %} is-active{% endif %}{% if media.media_type != 'image' %} product__media-item--full{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} {% unless is_initial_match %} hidden-media-color {% endunless %}"
-                data-media-id="{{ section.id }}-{{ media.id }}"
-                data-color-match="{{ media_color_value }}"
+                        class="product__media-item grid__item slider__slide{% if single_media_visible %} product__media-item--single{% endif %}{% if media.media_type != 'image' %} product__media-item--full{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %} {% unless is_initial_match %} hidden-media-color {% endunless %}"
+                        data-media-id="{{ section.id }}-{{ media.id }}"
+                        data-color-match="{{ media_color_value }}"
                 >
                 {%- liquid
               assign media_position = media_position | default: 0 | plus: 1
@@ -239,13 +243,22 @@
               endif
             endcapture
             assign media_index = media_index | plus: 1
+
+              assign featured_media_alt = featured_media.alt | downcase | replace: ' ', ''
+              assign featured_media_color_value = featured_media_alt | split: '#' | last
+
+              assign is_initial_match = false
+              if initial_color_value != blank and featured_media_color_value == initial_color_value
+                  assign is_initial_match = true
+              endif
           -%}
-          <li
-            id="Slide-Thumbnails-{{ section.id }}-0"
-            class="thumbnail-list__item slider__slide{% if section.settings.hide_variants and variant_images contains featured_media.src %} thumbnail-list_item--variant{% endif %}"
-            data-target="{{ section.id }}-{{ featured_media.id }}"
-            data-media-position="{{ media_index }}"
-          >
+            <li
+                    id="Slide-Thumbnails-{{ section.id }}-0"
+                    class="thumbnail-list__item slider__slide{% if section.settings.hide_variants and variant_images contains featured_media.src %} thumbnail-list_item--variant{% endif %} {% unless is_initial_match %} hidden-media-color-thumbnail {% endunless %}"
+                    data-target="{{ section.id }}-{{ featured_media.id }}"
+                    data-media-position="{{ media_index }}"
+                    data-color-match="{{ featured_media_color_value }}" // <-- ДОДАНО АТРИБУТ
+            >
             {%- capture thumbnail_id -%}
               Thumbnail-{{ section.id }}-0
             {%- endcapture -%}

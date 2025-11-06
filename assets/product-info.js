@@ -302,10 +302,10 @@ if (!customElements.get('product-info')) {
         }
 
         // set featured media as active in the media gallery
-        this.querySelector(`media-gallery`)?.setActiveMedia?.(
-          `${this.dataset.section}-${variantFeaturedMediaId}`,
-          true
-        );
+          this.querySelector(`media-gallery`)?.setActiveMedia?.(
+              `${this.dataset.section}-${variantFeaturedMediaId}`,
+              true
+          );
 
         // update media modal
         const modalContent = this.productModal?.querySelector(`.product-media-modal__content`);
@@ -422,19 +422,21 @@ if (!customElements.get('product-info')) {
             const galleryWrapper = this.querySelector('.product__media-wrapper');
             if (!galleryWrapper) return;
 
-            // 1. Очищуємо та форматуємо вибраний колір (наприклад, 'Denim' -> 'denim')
             const cleanColor = selectedColorValue.toLowerCase().replace(/\s/g, '');
 
-            // 2. Фільтрація всіх медіа-елементів та мініатюр
+            // Знаходимо всі елементи, які мають data-media-id (головна галерея та мініатюри)
             const allMedia = galleryWrapper.querySelectorAll('[data-color-match]');
 
-            // 3. Зберігаємо ID активного медіа (featured media)
-            const currentActiveMediaId = this.querySelector(`media-gallery`)?.dataset.activeMedia;
             let firstMatchingMediaId = null;
 
+            // 1. Скидаємо 'is-active' з усіх медіа та застосовуємо фільтр
             allMedia.forEach(mediaItem => {
                 const mediaColor = mediaItem.dataset.colorMatch;
                 const mediaId = mediaItem.dataset.mediaId;
+
+                // !!! Важливо: Завжди прибираємо клас is-active з усіх
+                // Якщо theme.js його потім додасть, він буде доданий лише до правильного елемента
+                mediaItem.classList.remove('is-active');
 
                 if (mediaColor === cleanColor) {
                     // Показати елемент
@@ -448,16 +450,18 @@ if (!customElements.get('product-info')) {
                 }
             });
 
-            // 4. Перехід на перший видимий слайд (для оновлення слайдера)
+            // 2. Перехід на перший видимий слайд
             if (firstMatchingMediaId) {
-                // Перемикаємо слайдер на перший знайдений елемент цього кольору
+                // Встановлюємо перший відповідний елемент як активний
                 this.querySelector(`media-gallery`)?.setActiveMedia?.(firstMatchingMediaId, true);
-            } else if (currentActiveMediaId) {
-                // Якщо новий колір не має медіа, повертаємося до featured media
-                this.querySelector(`media-gallery`)?.setActiveMedia?.(currentActiveMediaId, true);
+            } else {
+                // Якщо медіа не знайдено, переходимо до першого елемента галереї
+                const defaultMediaId = allMedia[0]?.dataset.mediaId;
+                if (defaultMediaId) {
+                    this.querySelector(`media-gallery`)?.setActiveMedia?.(defaultMediaId, true);
+                }
             }
         }
-
 
 
 
