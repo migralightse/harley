@@ -435,7 +435,6 @@ if (!customElements.get('product-info')) {
                 const mediaId = mediaItem.dataset.mediaId;
 
                 // !!! Важливо: Завжди прибираємо клас is-active з усіх
-                // Якщо theme.js його потім додасть, він буде доданий лише до правильного елемента
                 mediaItem.classList.remove('is-active');
 
                 if (mediaColor === cleanColor) {
