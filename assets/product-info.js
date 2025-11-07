@@ -417,51 +417,93 @@ if (!customElements.get('product-info')) {
 
 
         filterMediaByColor(selectedColorValue) {
-            if (!selectedColorValue) return;
+            // Якщо колір не передано — нічого не фільтруємо, показуємо всі медіа
+            if (!selectedColorValue) {
+                this.showAllMedia();
+                return;
+            }
 
             const galleryWrapper = this.querySelector('.product__media-wrapper');
             if (!galleryWrapper) return;
 
-            const cleanColor = selectedColorValue.toLowerCase().replace(/\s/g, '');
+            const cleanColor = String(selectedColorValue).toLowerCase().replace(/\s/g, '');
 
-            // Знаходимо всі елементи, які мають data-media-id (головна галерея та мініатюри)
-            const allMedia = galleryWrapper.querySelectorAll('[data-color-match]');
+            // Збираємо всі елементи з data-color-match (і головні, і мініатюри)
+            const allMedia = Array.from(galleryWrapper.querySelectorAll('[data-color-match]'));
 
+            // Для запам'ятовування першого знайденого прямого збігу
             let firstMatchingMediaId = null;
 
-            // 1. Скидаємо 'is-active' з усіх медіа та застосовуємо фільтр
+            // 1) Пройдемо по всіх елементах і визначимо видимість
             allMedia.forEach(mediaItem => {
-                const mediaColor = mediaItem.dataset.colorMatch;
+                // data-color-match може бути '' для fallback-елементів
+                const rawMediaColor = mediaItem.dataset.colorMatch;
+                const mediaColor = String(rawMediaColor ?? '').toLowerCase().replace(/\s/g, '');
                 const mediaId = mediaItem.dataset.mediaId;
+                const isFallback = mediaItem.dataset.isFallback === 'true';
 
-                // !!! Важливо: Завжди прибираємо клас is-active з усіх
+                // Завжди знімаємо active клас — потім встановимо його на видимий елемент
                 mediaItem.classList.remove('is-active');
 
-                if (mediaColor === cleanColor) {
-                    // Показати елемент
+                // ВИПРАВЛЕННЯ: Якщо це fallback медіа (альт відсутній або некоректний) => показуємо завжди
+                if (isFallback) {
                     mediaItem.classList.remove('hidden-media-color', 'hidden-media-color-thumbnail');
-                    if (!firstMatchingMediaId) {
-                        firstMatchingMediaId = mediaId;
-                    }
+                    // якщо ще нема першого visible, встановлюємо — але все одно шукаємо точний збіг першочергово
+                    if (!firstMatchingMediaId) firstMatchingMediaId = mediaId;
+                    return;
+                }
+
+                // Якщо mediaColor пустий => це також fallback => показуємо завжди
+                if (mediaColor === '') {
+                    mediaItem.classList.remove('hidden-media-color', 'hidden-media-color-thumbnail');
+                    if (!firstMatchingMediaId) firstMatchingMediaId = mediaId;
+                    return;
+                }
+
+                // Якщо кольори збігаються — показуємо
+                if (mediaColor === cleanColor) {
+                    mediaItem.classList.remove('hidden-media-color', 'hidden-media-color-thumbnail');
+                    if (!firstMatchingMediaId) firstMatchingMediaId = mediaId;
                 } else {
-                    // Сховати елемент
+                    // Інакше — ховаємо
                     mediaItem.classList.add('hidden-media-color', 'hidden-media-color-thumbnail');
                 }
             });
 
-            // 2. Перехід на перший видимий слайд
-            if (firstMatchingMediaId) {
-                // Встановлюємо перший відповідний елемент як активний
-                this.querySelector(`media-gallery`)?.setActiveMedia?.(firstMatchingMediaId, true);
-            } else {
-                // Якщо медіа не знайдено, переходимо до першого елемента галереї
-                const defaultMediaId = allMedia[0]?.dataset.mediaId;
-                if (defaultMediaId) {
-                    this.querySelector(`media-gallery`)?.setActiveMedia?.(defaultMediaId, true);
+            // 2) Визначимо перший видимий елемент (щоб бути впевненими, навіть якщо firstMatchingMediaId не встановився)
+            let firstVisibleMediaId = null;
+            for (let i = 0; i < allMedia.length; i++) {
+                const el = allMedia[i];
+                // елемент вважаємо видимим якщо не має класу hidden-media-color і не має hidden-media-color-thumbnail
+                if (!el.classList.contains('hidden-media-color') && !el.classList.contains('hidden-media-color-thumbnail')) {
+                    firstVisibleMediaId = el.dataset.mediaId;
+                    break;
                 }
+            }
+
+            const activeIdToSet = firstMatchingMediaId || firstVisibleMediaId || allMedia[0]?.dataset.mediaId;
+
+            if (activeIdToSet) {
+                // Викликаємо setActiveMedia на media-gallery (він очікує ідентифікатор у форматі data-media-id)
+                this.querySelector(`media-gallery`)?.setActiveMedia?.(activeIdToSet, true);
             }
         }
 
+        showAllMedia() {
+            const galleryWrapper = this.querySelector('.product__media-wrapper');
+            if (!galleryWrapper) return;
+
+            const allMedia = Array.from(galleryWrapper.querySelectorAll('[data-color-match]'));
+
+            allMedia.forEach(mediaItem => {
+                mediaItem.classList.remove('hidden-media-color', 'hidden-media-color-thumbnail');
+            });
+
+            // Активуємо перше медіа
+            if (allMedia.length > 0) {
+                this.querySelector(`media-gallery`)?.setActiveMedia?.(allMedia[0].dataset.mediaId, true);
+            }
+        }
 
 
       get sectionId() {
