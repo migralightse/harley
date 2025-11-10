@@ -178,7 +178,10 @@ if (!customElements.get('product-info')) {
           this.updateMedia(html, variant?.featured_media?.id);
 
             const selectedColorValue = variant?.options[0] || variant?.options[1] || variant?.options[2];
+/*
             this.filterMediaByColor(selectedColorValue);
+*/
+            console.log("12");
 
           const updateSourceFromDestination = (id, shouldHide = (source) => false) => {
             const source = html.getElementById(`${id}-${this.sectionId}`);
